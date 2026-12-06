@@ -7,7 +7,8 @@
 ![Particles](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGl2c2podHlmZTBsanprd2x6ZzV5bjR6eWVnb3ViNmtqYnZ3ZjM4ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/9yRMxLuRqyQ0x3jJXD/giphy.gif)
 
 #### About me  
-> - Present employment: Machine Learning Quant Analyst at Morgan Stanely
+> - Masters Student At Univeristy of Saarland
+> - Earlier employment: Machine Learning Quant Analyst at Morgan Stanely
 > - ML Research Intern at Nagasaki University
 > - Bachelor's Of Technology, Computer Science (Vellore Institue Of Technology, Chennai, India)
 
